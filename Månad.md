@@ -1,2 +1,2 @@
 # Vilken månad är det?
-Skriv in månadens hela namn, förkortning eller till och med nummer så får du reda på antalet dagar i den månaden. Helt enkelt ett totalt värdelöst program som visar JavaScript kunskaper :).
+Skriv in månadens hela namn, förkortning eller till och med nummer så får du reda på antalet dagar i den månaden. Helt enkelt ett totalt värdelöst program som visar JavaScript kunskaper. :)
